@@ -36,14 +36,20 @@ export default function About() {
                 <Grid item md={6} >
                     <Typography paragraph className={classes.description}>
                         <Box lineHeight={2}>
-                            Certified Full-Stack Web Developer at UC Berkeley, I am equipped with the skills needed to create effective application from creation to execution.
-                            I aim to develop powerful products with fast user interface and optimized performance while getting an attractive UI/UX interfaces.
-                                </Box>
+                            I'm a front-end developer based in Bordeaux, building web and mobile interfaces with React and React Native.
+                            I care about the details people notice without thinking about them: a layout that breathes, an animation that feels natural, a page that loads fast.
+                        </Box>
                         <br />
                         <Box lineHeight={2}>
-                            I developed an artistic sensitivity with my background in Art History and 5 years experience in this field. I seek to create harmony and a good balance between the color and components
-                            to get a clean and modern design. My creativity and my attention to detail allows me to have a cross functional collaboration with design team more efficient.
-                                </Box>
+                            I came to development from art history, a field I worked in for five years. That background still shapes how I work.
+                            I look for balance between color, typography and space, and I like interfaces that feel calm, clear and quietly elegant.
+                            After earning a Full-Stack Web Development certificate from UC Berkeley, I turned that sensitivity into products.
+                        </Box>
+                        <br />
+                        <Box lineHeight={2}>
+                            What I enjoy most is working where design and code meet. I work closely with designers to turn their mockups into interfaces
+                            that stay faithful to the original intent, while staying fast, accessible and easy to maintain.
+                        </Box>
                     </Typography>
                 </Grid>
                 <Grid item md={6}>
