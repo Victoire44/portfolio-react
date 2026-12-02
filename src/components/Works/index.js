@@ -11,12 +11,14 @@ import trainscheduler from "../Works/assets/train-scheduler.png";
 import wordguess from "../Works/assets/word-guess-game.png";
 import laminar from "../Works/assets/laminar.png";
 import netflix from "../Works/assets/netflix.png";
+import afd from "../Works/assets/afd.png";
 import purrfectmatch from "../Works/assets/purr-fect-match.png";
 import campdad from "../Works/assets/campdad.png";
 import zeuxis from "../Works/assets/zeuxis.png";
 import remibesse from "../Works/assets/remi-besse.png";
 import remiBesse from "../Works/assets/remibesse.png";
 import firminGirard from "../Works/assets/firmin-girard.png";
+import clemenceb from "../Works/assets/clemenceb.png";
 import Title from "../Title";
 import Section from "../Section";
 
@@ -51,6 +53,20 @@ export default function Works() {
             </div>
             <div className={classes.grid}>
                 <Grid container spacing={3}>
+                {(categoriesToShow.includes("projects") ?
+                        <Grid item md={4} sm={6} xs={12}>
+                            <Paper className={classes.paper}>
+                                <Card
+                                    image={afd}
+                                    title="Mate"
+                                    alt="Mate"
+                                    text="Mate, social network for IT consultant of AFD Tech"
+                                    tools="React Native, Tailwind, Swagger"
+                                    locked={true}
+                                />
+                            </Paper>
+                        </Grid>
+                        : null)}
                     {(categoriesToShow.includes("projects") ?
                         <Grid item md={4} sm={6} xs={12}>
                             <Paper className={classes.paper}>
@@ -67,14 +83,14 @@ export default function Works() {
                             </Paper>
                         </Grid>
                         : null)}
-                         {(categoriesToShow.includes("projects") ?
+                    {(categoriesToShow.includes("projects") ?
                         <Grid item md={4} sm={6} xs={12}>
                             <Paper className={classes.paper}>
                                 <Card
                                     image={remiBesse}
                                     title="Remi Besse"
                                     alt="Remi Besse"
-                                    text="Remi Besse, French artist, moviemaker and photographer (ancienne version)"
+                                    text="Remi Besse, French artist, moviemaker and photographer (old version)"
                                     tools="React.js, Material.UI & Framer"
                                     heroku="http://victoirebaron.com/remibesse/#/home"
                                     locked={false}
@@ -98,22 +114,51 @@ export default function Works() {
                             </Paper>
                         </Grid>
                         : null)}
-                        {(categoriesToShow.includes("projects") ?
-               <Grid item md={4} sm={6} xs={12}>
-                   <Paper className={classes.paper}>
-                       <Card
-                           image={zeuxis}
-                           title="Atelier Zeuxis"
-                           alt="Atelier Zeuxis"
-                           text="Art Gallery"
-                           tools="WordPress"
-                           heroku="https://atelierzeuxis.com/"
-                           locked={false}
-                       />
-                   </Paper>
-               </Grid>
+                    {(categoriesToShow.includes("projects") ?
+                        <Grid item md={4} sm={6} xs={12}>
+                            <Paper className={classes.paper}>
+                                <Card
+                                    image={zeuxis}
+                                    title="Atelier Zeuxis"
+                                    alt="Atelier Zeuxis"
+                                    text="Art Gallery"
+                                    tools="WordPress"
+                                    heroku="https://atelierzeuxis.com/"
+                                    locked={false}
+                                />
+                            </Paper>
+                        </Grid>
+                        : null)}
+                    {(categoriesToShow.includes("projects") ?
+                        <Grid item md={4} sm={6} xs={12}>
+                            <Paper className={classes.paper}>
+                                <Card
+                                    image={laminar}
+                                    title="Laminar"
+                                    alt="Netflix"
+                                    text="Netflix internal tool for Data Scientists and Streaming Engineers to explore client playback logs"
+                                    tools="React.js & Material.UI"
+                                    locked={true}
+                                />
+                            </Paper>
+                        </Grid>
                         : null)}
                         {(categoriesToShow.includes("projects") ?
+                        <Grid item md={4} sm={6} xs={12}>
+                            <Paper className={classes.paper}>
+                                <Card
+                                    image={clemenceb}
+                                    title="Clemence B"
+                                    alt="Clemence B"
+                                    tools="WordPress"
+                                    text="Writer's blog"
+                                    heroku="https://www.clemenceb.com/"
+                                    locked={false}
+                                />
+                            </Paper>
+                        </Grid>
+                        : null)}
+                    {(categoriesToShow.includes("projects") ?
                         <Grid item md={4} sm={6} xs={12}>
                             <Paper className={classes.paper}>
                                 <Card
@@ -225,6 +270,21 @@ export default function Works() {
                             </Paper>
                         </Grid>
                         : null)}
+                      {(categoriesToShow.includes("projects") ? 
+                       <Grid item md={4} sm={6} xs={12}>
+                       <Paper className={classes.paper}>
+                      <Card
+                        image={liri}
+                        title="Liri"
+                        alt="Liri"
+                        tools="Node.js"
+                        text="Command line app with band in town, Spotify, OMDB APIs"
+                        github="https://github.com/Victoire44/liri-node-app"
+                        locked={false}
+                    /> 
+                    </Paper>
+                </Grid>
+                : null)}
                 </Grid>
             </div>
         </Section>
@@ -232,14 +292,6 @@ export default function Works() {
 }
 
 
-{/* {(categoriesToShow.includes("projects") ? <Card
-                        image={laminar}
-                        title="Laminar"
-                        alt="Netflix"
-                        text="Netflix internal tool for Data Scientists and Streaming Engineers to explore client playback logs"
-                        tools="React.js & Material.UI"
-                        locked={true}
-                    /> : null)} */}
 
 {/* {(categoriesToShow.includes("projects") ? <Card
                         image={burger}

@@ -128,7 +128,7 @@ export default function Header({ ref }) {
     useEffect(() => {
         window.addEventListener('scroll', handleScroll)
         return () => {
-            window.removeEventListener('scroll', () => handleScroll)
+            window.removeEventListener('scroll', handleScroll)
         }
     }, [])
 
@@ -144,8 +144,8 @@ export default function Header({ ref }) {
                     variants={description}
                     className={classes.description}>
                     <Typography >I'm Victoire Baron.</Typography>
-                    <Typography >Front End Developer based in San Francisco.</Typography>
-                    <Typography >Currently building user interface of this <Link href="https://remibesse.com" target="_blank">website</Link>.</Typography>
+                    <Typography >Front-end Developer based in Bordeaux.</Typography>
+                    <Typography >Using React JS and React Native for Web and Mobile development.</Typography>
                 </motion.div>
             </Container>
             <div ref={menuRef} style={{ position: "absolute", bottom: "70px", height: "64px" }}>
