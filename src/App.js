@@ -25,7 +25,6 @@ export default function App() {
   return (
     <div>
       <Helmet>
-        <link href="https://fonts.googleapis.com/css2?family=Lato&family=Spartan&family=Poiret+One&display=swap" rel="stylesheet" />
         <link rel="icon" type="image/svg+xml" href={FaviconSvg} />
         <link rel="icon" type="image/png" href={FaviconPng} />
         <title>Victoire Baron</title>
